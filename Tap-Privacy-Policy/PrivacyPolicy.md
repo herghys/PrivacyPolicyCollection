@@ -1,66 +1,90 @@
-**Privacy Policy**
+# Privacy Policy for Tap!
 
-Herghys Studio built the Tap! app as a Free app. This SERVICE is provided by Herghys Studio at no cost and is intended for use as is.
+**Effective date: November 1, 2026**
 
-This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
+Herghys Studio ("we," "us," or “our”) provides Tap! (the “App”) as a free application. This Privacy Policy explains how information may be collected, used, and shared when you use the App.
 
-If you choose to use my Service, then you agree to the collection and use of information in relation to this policy. The Personal Information that I collect is used for providing and improving the Service. I will not use or share your information with anyone except as described in this Privacy Policy.
+By using the App, you acknowledge the practices described in this Privacy Policy. Where applicable law requires consent for particular processing, we will rely on the appropriate consent or other lawful basis rather than treating use of the App alone as consent.
 
-The terms used in this Privacy Policy have the same meanings as in our Terms and Conditions, which are accessible at Tap! unless otherwise defined in this Privacy Policy.
+## 1. Information We Collect
 
-**Information Collection and Use**
+The information processed depends on how you use the App and which services are enabled in the version you install. We may process information in the following categories:
 
-For a better experience, while using our Service, I may require you to provide us with certain personally identifiable information. The information that I request will be retained on your device and is not collected by me in any way.
+- **Device and identifiers:** device type and model, operating system and version, app version, language, time zone, network information, IP address, advertising ID (such as the Android Advertising ID or Apple advertising identifier where available), app-set or vendor identifiers, and advertising/privacy settings.
+- **Advertising and app activity:** ads shown, viewed, clicked, or interacted with; ad requests and delivery information; app interactions or events relevant to ad performance; and information used to limit repeated ads or detect invalid activity.
+- **Diagnostics and performance:** crash reports, error logs, performance information, and information about the app session.
+- **Information you provide:** information you choose to send us when contacting us for support or feedback.
 
-The app does use third-party services that may collect information used to identify you.
+Some of this information may be collected automatically by third-party SDKs integrated into the App. It may be sent directly from your device to the relevant provider; we may not receive or have access to every item collected by that provider. We do not intentionally ask you to provide sensitive personal information through the App.
 
-Link to the privacy policy of third-party service providers used by the app
+## 2. Advertising and Third-Party SDKs
 
-*   [Google Play Services](https://www.google.com/policies/privacy/)
-*   [AdMob](https://support.google.com/admob/answer/6128543?hl=en)
-*   [Unity](https://unity3d.com/legal/privacy-policy)
+The App may use third-party advertising services to display ads, measure advertising performance, prevent fraud and abuse, and support the App. Depending on the version of the App and the advertising configuration, these services may include:
 
-**Log Data**
+- [AppLovin](https://www.applovin.com/privacy/)
+- [Google AdMob / Google Mobile Ads](https://support.google.com/admob/answer/6128543?hl=en)
+- [Unity](https://unity.com/legal/privacy-policy) and/or [Unity Ads](https://unity.com/legal/privacy-policy), if Unity advertising services are enabled
+- Other advertising networks or mediation partners that may be added to the App in the future.
 
-I want to inform you that whenever you use my Service, in a case of an error in the app I collect data and information (through third-party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing my Service, the time and date of your use of the Service, and other statistics.
+Advertising providers may process device information, IP address, advertising identifiers, app activity, ad interaction data, diagnostics, and related signals. Depending on the provider, your device settings, your consent choices, and applicable law, this information may be used to deliver contextual or personalized ads, limit ad frequency, measure ad performance, detect invalid traffic, and improve advertising services.
 
-**Cookies**
+Advertising providers may receive information directly from your device and may process it under their own privacy policies. Their practices, data retention periods, and privacy controls are governed by their respective policies. Please review the linked policies for further details.
 
-Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's internal memory.
+**Provider list accuracy:** We will update this section when advertising providers used by the App change. A provider should be listed as currently used only if its SDK, mediation adapter, or advertising service is actually enabled in the released App.
 
-This Service does not use these “cookies” explicitly. However, the app may use third-party code and libraries that use “cookies” to collect information and improve their services. You have the option to either accept or refuse these cookies and know when a cookie is being sent to your device. If you choose to refuse our cookies, you may not be able to use some portions of this Service.
+## 3. How Information Is Used
 
-**Service Providers**
+Information processed through the App or its service providers may be used to:
 
-I may employ third-party companies and individuals due to the following reasons:
+- Provide and maintain the App and its features;
+- Display and deliver advertisements;
+- Measure ad delivery and performance;
+- Limit repeated advertisements and detect invalid activity, fraud, or abuse;
+- Diagnose crashes, fix errors, and improve stability and performance;
+- Respond to support requests; and
+- Meet legal, regulatory, and security requirements.
 
-*   To facilitate our Service;
-*   To provide the Service on our behalf;
-*   To perform Service-related services; or
-*   To assist us in analyzing how our Service is used.
+We do not sell information that you directly provide to us as a standalone data-broker business. However, some advertising technologies may process or disclose information for personalized advertising or similar purposes as defined by applicable privacy laws. See the relevant provider policies and your available privacy controls for details.
 
-I want to inform users of this Service that these third parties have access to their Personal Information. The reason is to perform the tasks assigned to them on our behalf. However, they are obligated not to disclose or use the information for any other purpose.
+## 4. Sharing of Information
 
-**Security**
+We may share information with service providers that help operate, maintain, analyze, or support the App. Advertising SDKs may also transmit information directly to advertising networks, mediation partners, advertisers, measurement partners, and fraud-prevention providers.
 
-I value your trust in providing us your Personal Information, thus we are striving to use commercially acceptable means of protecting it. But remember that no method of transmission over the internet, or method of electronic storage is 100% secure and reliable, and I cannot guarantee its absolute security.
+Information may also be disclosed where required by law, to protect users or the App, or in connection with a business transfer, subject to applicable law.
 
-**Links to Other Sites**
+## 5. Your Choices and Privacy Controls
 
-This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by me. Therefore, I strongly advise you to review the Privacy Policy of these websites. I have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
+You may be able to limit advertising-related processing through:
 
-**Children’s Privacy**
+- Your device's advertising or privacy settings, including resetting or deleting the advertising ID where supported;
+- Consent choices or privacy options presented in the App or by a consent-management tool, where available; and
+- Privacy controls offered by the relevant advertising provider.
 
-These Services do not address anyone under the age of 13. I do not knowingly collect personally identifiable information from children under 13 years of age. In the case I discover that a child under 13 has provided me with personal information, I immediately delete this from our servers. If you are a parent or guardian and you are aware that your child has provided us with personal information, please contact me so that I will be able to do the necessary actions.
+Changing your advertising settings may reduce personalized advertising, but you may still see ads. The available controls depend on your device, region, and the services used by the App. Where required, we will request consent before enabling relevant processing and will respect applicable opt-out choices.
 
-**Changes to This Privacy Policy**
+## 6. Data Retention and Security
 
-I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page.
+We retain information we directly receive only for as long as reasonably necessary for the purposes described in this policy, unless a longer period is required or permitted by law. Third-party providers determine retention periods for information they collect under their own policies.
 
-This policy is effective as of 2023-05-06
+We use reasonable measures to protect information under our control. No method of electronic transmission or storage is completely secure, and we cannot guarantee absolute security. The security practices of third-party providers are described in their own policies.
 
-**Contact Us**
+## 7. Children's Privacy
 
-If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at helmi.santosa1@gmail.com.
+The App is not intended for children where use of the App or its advertising services would be prohibited by applicable law or provider policy. We do not knowingly solicit personal information from children through the App. Advertising SDKs may have additional age, audience, and consent restrictions. If the App's target audience or actual use includes children, its store listing, SDK configuration, and advertising practices must be configured to meet applicable child-safety and family policies.
 
-This privacy policy page was created at [privacypolicytemplate.net](https://privacypolicytemplate.net) and modified/generated by [App Privacy Policy Generator](https://app-privacy-policy-generator.nisrulz.com/)
+If you believe a child has provided personal information directly to us, contact us using the details below so we can review the request and take appropriate action.
+
+## 8. Links to Other Websites
+
+The App or its advertisements may link to third-party websites or services. Those websites and services are not controlled by us. Review their privacy policies before providing information to them.
+
+## 9. Changes to This Privacy Policy
+
+We may update this Privacy Policy from time to time. We will publish the revised policy on this page and update the effective date. Please review it periodically.
+
+## 10. Contact Us
+
+If you have questions or requests concerning this Privacy Policy, contact:
+
+**Herghys Studio**  
+Email: [helmi.santosa1@gmail.com](mailto:helmi.santosa1@gmail.com)
