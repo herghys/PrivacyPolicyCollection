@@ -1,19 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
 :root {
-    --bg: #0b0d13;
-    --bg-secondary: #11141f;
-    --surface: #141724;
-    --surface-hover: #191e30;
-    --border: rgba(255, 255, 255, 0.08);
-    --border-hover: rgba(59, 130, 246, 0.45);
-    --text-primary: #f8fafc;
-    --text-secondary: #cbd5e1;
-    --text-muted: #94a3b8;
-    --text-dim: #64748b;
-    --accent: #3b82f6;
-    --tag-bg: rgba(255, 255, 255, 0.04);
-    --tag-border: rgba(255, 255, 255, 0.09);
-    --font-sans: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    --bg: #050a06;
+    --bg-secondary: #09130b;
+    --surface: #09130b;
+    --surface-hover: #0e1e12;
+    --border: #194022;
+    --border-hover: #33ff66;
+    --text-primary: #7dff9b;
+    --text-secondary: #5cd678;
+    --text-muted: #39964e;
+    --text-dim: #2b753c;
+    --accent: #33ff66;
+    --tag-bg: #0e1e12;
+    --tag-border: #194022;
+    --font-sans: "Lucida Console", "Courier New", Consolas, monospace;
+    --font-mono: "Lucida Console", "Courier New", Consolas, monospace;
 
     --space-1: 4px;
     --space-2: 8px;
@@ -21,9 +23,9 @@
     --space-4: 24px;
     --space-5: 32px;
     --space-6: 48px;
-    --radius-sm: 4px;
-    --radius-md: 6px;
-    --focus-ring: 2px solid #60a5fa;
+    --radius-sm: 2px;
+    --radius-md: 2px;
+    --focus-ring: 2px solid #33ff66;
 }
 
 * {
@@ -53,7 +55,7 @@ a {
 }
 
 a:hover {
-    color: #60a5fa;
+    color: #7dff9b;
 }
 
 /* ==========================================================================
@@ -63,14 +65,12 @@ a:hover {
     position: sticky;
     top: 0;
     z-index: 1000;
-    background: rgba(11, 13, 19, 0.9);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
+    background: rgba(5, 10, 6, 0.9);
     border-bottom: 1px solid var(--border);
 }
 
 .header-inner {
-    max-width: 1200px;
+    max-width: 100%;
     margin: 0 auto;
     padding: 14px var(--space-4);
     display: flex;
@@ -273,14 +273,14 @@ a:hover {
     margin-top: var(--space-2);
     font-size: 13px;
     font-weight: 500;
-    color: #60a5fa;
+    color: #7dff9b;
 }
 
 /* ==========================================================================
    Directory Collection Page (/PrivacyPolicyCollection/)
    ========================================================================== */
 .policy-shell {
-    max-width: 1200px;
+    max-width: 100%;
     margin: 0 auto;
     padding: var(--space-5) var(--space-4) var(--space-6);
 }
@@ -304,7 +304,7 @@ a:hover {
 }
 
 .breadcrumb a {
-    color: #60a5fa;
+    color: #7dff9b;
 }
 
 .page-title {
@@ -466,13 +466,13 @@ a:hover {
 }
 
 .dir-row[aria-selected="true"] {
-    background: rgba(59, 130, 246, 0.09);
+    background: rgba(51, 255, 102, 0.09);
     border-left-color: var(--accent);
 }
 
 .dir-icon {
     margin-top: 2px;
-    color: #60a5fa;
+    color: #7dff9b;
     flex-shrink: 0;
 }
 
@@ -724,7 +724,7 @@ a:hover {
 }
 
 .policy-prose a {
-    color: #60a5fa;
+    color: #7dff9b;
     text-decoration: underline;
 }
 
@@ -786,7 +786,7 @@ a:hover {
     align-items: center;
     gap: 6px;
     font-size: 14px;
-    color: #60a5fa;
+    color: #7dff9b;
     margin-bottom: var(--space-2);
 }
 
@@ -896,7 +896,7 @@ a:hover {
 .toc-link.active {
     color: var(--text-primary);
     border-left-color: var(--accent);
-    background: rgba(59, 130, 246, 0.08);
+    background: rgba(51, 255, 102, 0.08);
     font-weight: 500;
 }
 
@@ -950,7 +950,7 @@ a:hover {
 }
 
 .doc-section a {
-    color: #60a5fa;
+    color: #7dff9b;
     text-decoration: underline;
 }
 
@@ -1069,4 +1069,181 @@ a:hover {
     .sdk-detail[hidden] {
         display: block !important;
     }
+}
+
+
+/* ==========================================================================
+   Fallout / RobCo Terminal Sync Layer
+   ========================================================================== */
+html, body {
+  font-family: "Lucida Console", "Courier New", Consolas, monospace;
+  font-size: 14px;
+  line-height: 1.5;
+  background-color: #050a06;
+  color: #33ff66;
+}
+
+.site-header,
+.site-footer {
+  background: #09130b;
+  border-color: #194022;
+}
+
+.header-inner,
+.container,
+.main-content,
+.policy-container,
+.directory-container {
+  max-width: 100%;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+.policy-card,
+.app-card,
+.card,
+.btn,
+.tag,
+.badge,
+input,
+select {
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background-color: #050a06;
+  border-color: #194022;
+}
+
+.policy-card:hover,
+.app-card:hover,
+.card:hover {
+  background-color: #09130b;
+  border-color: #33ff66;
+  transform: none !important;
+}
+
+a {
+  color: #33ff66;
+}
+
+a:hover,
+.btn:hover {
+  background-color: #33ff66 !important;
+  color: #050a06 !important;
+  border-color: #33ff66 !important;
+  text-decoration: none;
+}
+
+h1, h2, h3 {
+  color: #ffb000;
+}
+
+
+/* Terminal Directory & Reader Overrides */
+.policy-shell {
+  max-width: 100% !important;
+  padding: 1.25rem !important;
+}
+
+.page-intro {
+  border-bottom: 1px dashed #194022;
+  padding-bottom: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.page-title {
+  font-size: 1.15rem !important;
+  color: #ffb000 !important;
+}
+
+.page-subtitle {
+  color: #26b84c !important;
+  font-size: 0.88rem !important;
+}
+
+.dir-panel,
+.reader-panel {
+  background: #050a06 !important;
+  border: 1px solid #194022 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+.dir-panel-head,
+.dir-controls,
+.dir-footer-hint,
+.reader-head,
+.reader-tabs {
+  background: #09130b !important;
+  border-color: #194022 !important;
+}
+
+.search-input,
+.search-kbd,
+.btn-ui,
+.tab-btn,
+.sort-btn,
+.dir-item,
+.nav-btn {
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  font-family: "Lucida Console", "Courier New", Consolas, monospace !important;
+}
+
+.btn-ui,
+.sort-btn {
+  background: transparent !important;
+  border: 1px solid #194022 !important;
+  color: #33ff66 !important;
+}
+
+.btn-ui:hover,
+.sort-btn:hover,
+.tab-btn:hover,
+.tab-btn[aria-selected="true"],
+.dir-item:hover,
+.dir-item[aria-selected="true"],
+.dir-item.active {
+  background: #33ff66 !important;
+  color: #050a06 !important;
+  border-color: #33ff66 !important;
+}
+
+.dir-item[aria-selected="true"] *,
+.dir-item.active *,
+.dir-item:hover * {
+  color: #050a06 !important;
+}
+
+.reader-body {
+  color: #33ff66 !important;
+}
+
+.reader-body code,
+.reader-body pre {
+  background: #09130b !important;
+  border: 1px solid #194022 !important;
+  border-radius: 0 !important;
+  color: #7dff9b !important;
+}
+
+
+/* Pin footer cleanly to bottom of page */
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.policy-shell,
+.policy-container,
+main {
+  flex: 1 0 auto;
+}
+
+.site-footer {
+  margin-top: auto;
+  padding: 0.65rem 1.25rem !important;
+  border-top: 1px solid #194022 !important;
+  text-align: left !important;
+  font-size: 0.82rem !important;
 }
