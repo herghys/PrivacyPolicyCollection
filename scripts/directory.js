@@ -1,6 +1,6 @@
 (function () {
     var REPO_API = 'https://api.github.com/repos/herghys/PrivacyPolicyCollection/contents';
-    var CACHE_KEY = 'herghys_privacy_collection_v1';
+    var CACHE_KEY = 'herghys_privacy_collection_v2';
     var IGNORED_DIRS = { styles: true, scripts: true };
 
     var SDK_CATALOG = {
@@ -43,6 +43,15 @@
     };
 
     var FALLBACK_ENTRIES = [
+        {
+            slug: 'Zoolo-Privacy-Policy',
+            appName: 'Zoolo',
+            effectiveDate: '2026-11-29',
+            effectiveLabel: 'Nov 29, 2026',
+            sdks: ['Google Play Services', 'AdMob', 'Unity'],
+            childrenTargeted: true,
+            mdFile: 'PrivacyPolicy.md'
+        },
         {
             slug: 'TapColored-Privacy-Policy',
             appName: 'Tap Colored',
@@ -178,12 +187,15 @@
             return SDK_CATALOG[name].pattern.test(html);
         });
 
+        var childrenTargeted = /COPPA|Google Play Families|intended for children|designed for children/i.test(html);
+
         return {
             slug: slug,
             appName: appName,
             effectiveDate: effectiveDate,
             effectiveLabel: effectiveLabel,
             sdks: sdks.length ? sdks : ((fallback && fallback.sdks) || ['Google Play Services', 'AdMob', 'Unity']),
+            childrenTargeted: childrenTargeted || Boolean(fallback && fallback.childrenTargeted),
             mdFile: (fallback && fallback.mdFile) || 'PrivacyPolicy.md'
         };
     }
@@ -317,8 +329,10 @@
                 '</div>' +
                 '<div class="fact-card">' +
                     '<div class="fact-label">Children’s Privacy</div>' +
-                    '<div class="fact-value">Not targeted under 13</div>' +
-                    '<div class="fact-note">We do not knowingly collect personal information from children under 13 years of age.</div>' +
+                    '<div class="fact-value">' + (entry.childrenTargeted ? 'COPPA &amp; Families Compliant' : 'Not targeted under 13') + '</div>' +
+                    '<div class="fact-note">' + (entry.childrenTargeted
+                        ? 'Designed for children under 13 and families. No personal data collection or behavioral tracking.'
+                        : 'We do not knowingly collect personal information from children under 13 years of age.') + '</div>' +
                 '</div>' +
                 '<div class="fact-card">' +
                     '<div class="fact-label">Privacy Contact</div>' +
@@ -356,7 +370,9 @@
                 '<h2>Log Data &amp; Cookies</h2>' +
                 '<p>In the event of an error in the app, third-party services may collect diagnostic Log Data (such as IP address, device name, OS version, and timestamp). While the app does not use cookies explicitly, third-party libraries may use cookies to improve their services.</p>' +
                 '<h2>Security &amp; Children’s Privacy</h2>' +
-                '<p>We strive to use commercially acceptable means of protecting your information, though no method of electronic transmission or storage is 100% secure. This Service does not address anyone under the age of 13, and we do not knowingly collect personal information from children under 13.</p>' +
+                (entry.childrenTargeted
+                    ? '<p><strong>' + escapeHtml(entry.appName) + '</strong> is designed for children and families in compliance with COPPA, GDPR-K, and the Google Play Families Policy. We do not collect personal information, do not require accounts, and do not use personalized advertising or behavioral tracking.</p>'
+                    : '<p>We strive to use commercially acceptable means of protecting your information, though no method of electronic transmission or storage is 100% secure. This Service does not address anyone under the age of 13, and we do not knowingly collect personal information from children under 13.</p>') +
                 '<h2>Changes &amp; Contact</h2>' +
                 '<p>This policy is effective as of <strong>' + escapeHtml(entry.effectiveDate) + '</strong>. For the complete legal text, open the <a href="' + encodeURIComponent(entry.slug) + '/">full policy page</a>. For questions, contact <a href="mailto:helmi.santosa1@gmail.com">helmi.santosa1@gmail.com</a>.</p>' +
             '</article>'
