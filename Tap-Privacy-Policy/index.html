@@ -1,25 +1,59 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Privacy Policy for Tap! by Herghys Studio.">
-  <title>Privacy Policy - Tap!</title>
-  <style>
-    :root { color-scheme: light dark; }
-    body { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.65; max-width: 850px; margin: 0 auto; padding: 2rem 1.25rem; }
-    h1, h2 { line-height: 1.25; }
-    h1 { margin-bottom: .25rem; }
-    .effective { opacity: .75; margin-top: 0; }
-    a { overflow-wrap: anywhere; }
-    li { margin: .35rem 0; }
-    footer { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #8886; }
-  </style>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — Tap! | Herghys Studio</title>
+    <meta name="description" content="Privacy Policy for Tap! by Herghys Studio." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../styles/privacy.css?v=5" />
+    <script>
+        (function () {
+            var t = localStorage.getItem('herghys_theme') || 'dark';
+            if (t === 'light') document.documentElement.setAttribute('data-theme', 'light');
+        })();
+    </script>
+    <script src="../scripts/policy.js" defer></script>
 </head>
 <body>
-  <main>
-    <h1>Privacy Policy for Tap!</h1>
-    <p class="effective"><strong>Effective date: November 1, 2026</strong></p>
+    <div class="progress-track" aria-hidden="true">
+        <div id="reading-progress" class="progress-bar"></div>
+    </div>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="https://herghys.github.io/" class="brand-logo">herghys<span class="dot">.</span></a>
+            <nav class="site-nav">
+                <a href="https://herghys.github.io/">Home</a>
+                <a href="https://herghys.github.io/resume/">Resume</a>
+                <a href="https://herghys.github.io/portfolio/">Portfolios</a>
+                <a href="../" class="nav-btn">Privacy Policies</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="doc-shell">
+        <div class="doc-header">
+            <div>
+                <a class="doc-back" href="../">&larr; All Privacy Policies</a>
+                <h1 class="doc-title">Tap! Privacy Policy</h1>
+                <div class="doc-meta">
+                    <span>Publisher: Herghys Studio</span>
+                    <span>&bull;</span>
+                    <span>Effective: November 1, 2026</span>
+                </div>
+            </div>
+            <div class="doc-actions">
+                <button type="button" id="copy-link-btn" class="btn-ui sm">Copy Link</button>
+                <button type="button" id="print-btn" class="btn-ui sm">Print</button>
+                <a class="btn-ui sm" href="PrivacyPolicy.md">Markdown</a>
+            </div>
+        </div>
+
+        <article class="doc-article">
+            <p class="effective"><strong>Effective date: November 1, 2026</strong></p>
     <p>Herghys Studio ("we," "us," or "our") provides Tap! (the "App") as a free application. This Privacy Policy explains how information may be collected, used, and shared when you use the App.</p>
     <p>By using the App, you acknowledge the practices described in this Privacy Policy. Where applicable law requires consent for particular processing, we will rely on the appropriate consent or other lawful basis rather than treating use of the App alone as consent.</p>
 
@@ -88,7 +122,12 @@
     <h2>10. Contact Us</h2>
     <p>If you have questions or requests concerning this Privacy Policy, contact:</p>
     <p><strong>Herghys Studio</strong><br>Email: <a href="mailto:helmi.santosa1@gmail.com">helmi.santosa1@gmail.com</a></p>
-  </main>
-  <footer><small>Privacy Policy for Tap! by Herghys Studio.</small></footer>
+        </article>
+
+        <footer class="doc-footer">
+            <span>&copy; 2026 Helmi Arghya Santosa (Herghys Studio)</span>
+            <span><a href="../">Back to Privacy Policy Directory</a></span>
+        </footer>
+    </main>
 </body>
 </html>

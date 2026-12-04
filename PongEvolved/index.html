@@ -1,28 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy for Pong Evolved</title>
-<meta name="description" content="Privacy Policy for Pong Evolved by Herghys Studio">
-<style>
-  :root { color-scheme: light dark; --bg: #ffffff; --fg: #1f2328; --muted: #59636e; --link: #0969da; --rule: #d1d9e0; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg: #0d1117; --fg: #e6edf3; --muted: #9198a1; --link: #4493f8; --rule: #3d444d; }
-  }
-  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
-  main { max-width: 760px; margin: 0 auto; padding: 2.5rem 1.25rem 1.5rem; }
-  h1 { font-size: 2rem; line-height: 1.25; margin: 0 0 1rem; }
-  h2 { font-size: 1.35rem; margin: 2.25rem 0 0.75rem; padding-bottom: 0.3rem; border-bottom: 1px solid var(--rule); }
-  a { color: var(--link); }
-  li { margin: 0.35rem 0; }
-  footer { max-width: 760px; margin: 0 auto; padding: 1rem 1.25rem 3rem; color: var(--muted); font-size: 0.875rem; border-top: 1px solid var(--rule); }
-</style>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — Pong Evolved | Herghys Studio</title>
+    <meta name="description" content="Privacy Policy for Pong Evolved by Herghys Studio." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../styles/privacy.css?v=5" />
+    <script>
+        (function () {
+            var t = localStorage.getItem('herghys_theme') || 'dark';
+            if (t === 'light') document.documentElement.setAttribute('data-theme', 'light');
+        })();
+    </script>
+    <script src="../scripts/policy.js" defer></script>
 </head>
 <body>
-<main>
-<h1>Privacy Policy for Pong Evolved</h1>
-<p><strong>Effective date: November 4, 2026</strong></p>
+    <div class="progress-track" aria-hidden="true">
+        <div id="reading-progress" class="progress-bar"></div>
+    </div>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="https://herghys.github.io/" class="brand-logo">herghys<span class="dot">.</span></a>
+            <nav class="site-nav">
+                <a href="https://herghys.github.io/">Home</a>
+                <a href="https://herghys.github.io/resume/">Resume</a>
+                <a href="https://herghys.github.io/portfolio/">Portfolios</a>
+                <a href="../" class="nav-btn">Privacy Policies</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="doc-shell">
+        <div class="doc-header">
+            <div>
+                <a class="doc-back" href="../">&larr; All Privacy Policies</a>
+                <h1 class="doc-title">Pong Evolved Privacy Policy</h1>
+                <div class="doc-meta">
+                    <span>Publisher: Herghys Studio</span>
+                    <span>&bull;</span>
+                    <span>Effective: November 4, 2026</span>
+                </div>
+            </div>
+            <div class="doc-actions">
+                <button type="button" id="copy-link-btn" class="btn-ui sm">Copy Link</button>
+                <button type="button" id="print-btn" class="btn-ui sm">Print</button>
+                <a class="btn-ui sm" href="PrivacyPolicy.md">Markdown</a>
+            </div>
+        </div>
+
+        <article class="doc-article">
+            <p><strong>Effective date: November 4, 2026</strong></p>
 <p>Herghys Studio (“we,” “us,” or “our”) provides Pong Evolved (the “App”) as a free application. This Privacy Policy explains how information may be collected, used, and shared when you use the App.</p>
 <p>By using the App, you acknowledge the practices described in this Privacy Policy. Where applicable law requires consent for particular processing, we will rely on the appropriate consent or other lawful basis rather than treating use of the App alone as consent.</p>
 <h2>1. Information We Collect</h2>
@@ -82,7 +113,12 @@
 <p>If you have questions or requests concerning this Privacy Policy, contact:</p>
 <p><strong>Herghys Studio</strong><br />
 Email: <a href="mailto:helmi.santosa1@gmail.com">helmi.santosa1@gmail.com</a></p>
-</main>
-<footer>&copy; 2026 Herghys Studio</footer>
+        </article>
+
+        <footer class="doc-footer">
+            <span>&copy; 2026 Helmi Arghya Santosa (Herghys Studio)</span>
+            <span><a href="../">Back to Privacy Policy Directory</a></span>
+        </footer>
+    </main>
 </body>
 </html>

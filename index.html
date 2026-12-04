@@ -3,27 +3,33 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Privacy Policies | Herghys Studio</title>
-    <meta name="description" content="Open directory and interactive reader for privacy policies of apps and games by Herghys Studio." />
+    <title>Privacy Policies — Herghys Studio</title>
+    <meta name="description" content="Official privacy policy directory for mobile applications and games published by Herghys Studio." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles/privacy.css?v=2" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles/privacy.css?v=4" />
+    <script>
+        (function () {
+            var t = localStorage.getItem('herghys_theme') || 'dark';
+            if (t === 'light') document.documentElement.setAttribute('data-theme', 'light');
+        })();
+    </script>
     <script src="scripts/directory.js?v=2" defer></script>
 </head>
 <body class="policy-dock-shell">
 
     <div class="policy-dock-layout">
-        <!-- Left Permanently Docked Directory Rail -->
+        <!-- Left Sidebar: App Directory -->
         <aside class="dir-panel" aria-label="Privacy policy directory">
             <div class="dock-brand-bar">
-                <span><span class="dock-brand-prompt">herghys@dev</span>:~/privacy</span>
-                <span class="dock-tag">dock</span>
+                <span class="dock-brand-title">Herghys Studio</span>
+                <span class="dock-tag">Legal</span>
             </div>
 
             <div class="dir-panel-head">
                 <div class="dir-path-row">
-                    <span class="dir-path">/PrivacyPolicyCollection</span>
+                    <span class="dir-path">Privacy Policies</span>
                     <span id="dir-count" class="dir-count">5 apps</span>
                 </div>
                 <div class="search-wrap">
@@ -31,7 +37,7 @@
                         type="search"
                         id="dir-filter"
                         class="search-input"
-                        placeholder="> filter by app name..."
+                        placeholder="Filter by app name..."
                         aria-label="Filter privacy policies"
                     />
                     <span class="search-kbd" aria-hidden="true">/</span>
@@ -39,7 +45,7 @@
             </div>
 
             <div class="dir-controls">
-                <span>Directory listing</span>
+                <span>Applications</span>
                 <button type="button" id="sort-btn" class="sort-btn" aria-label="Toggle alphabetical sort">
                     Name <span id="sort-arrow">&uarr;</span>
                 </button>
@@ -50,28 +56,28 @@
             <div class="dir-dock-links">
                 <span class="dir-links-label">Navigation</span>
                 <div class="dir-links-row">
-                    <a href="https://herghys.github.io/">Home</a>
+                    <a href="https://herghys.github.io/">Resume</a>
                     <a href="https://herghys.github.io/portfolio/">Portfolio</a>
-                    <a href="https://herghys.github.io/resume/">Resume</a>
                     <a href="https://github.com/herghys/PrivacyPolicyCollection" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
                 </div>
             </div>
 
             <div class="dir-footer-hint">
-                <span>&uarr;&darr; switch apps</span>
+                <span>&uarr;&darr; navigate</span>
                 <span>/ search</span>
             </div>
         </aside>
 
-        <!-- Right Docked Content Reader (Full Height, No Window Chrome) -->
+        <!-- Right Content Reader -->
         <main class="reader-panel" aria-live="polite" aria-label="Selected privacy policy">
             <div class="reader-topbar">
-                <div class="reader-cmd">
-                    <span class="prompt-user">herghys@dev</span><span class="prompt-sep">:</span><span class="prompt-dir">~/privacy</span><span class="prompt-sig">$</span>
-                    <span>cat</span> <code id="reader-path">/PrivacyPolicyCollection/TapColored-Privacy-Policy/</code>
+                <div class="reader-breadcrumb">
+                    <span>Privacy Policy Collection</span>
+                    <span>/</span>
+                    <code id="reader-path">/PrivacyPolicyCollection/TapColored-Privacy-Policy/</code>
                 </div>
                 <a class="btn-ui sm" href="https://github.com/herghys/PrivacyPolicyCollection" target="_blank" rel="noopener noreferrer">
-                    Repository &nearr;
+                    View Source &nearr;
                 </a>
             </div>
 
@@ -85,6 +91,7 @@
                     </div>
                 </div>
                 <div class="reader-actions">
+                    <button type="button" id="theme-toggle" class="btn-ui sm" aria-label="Toggle color theme" title="Toggle color theme"></button>
                     <button type="button" id="copy-url-btn" class="btn-ui sm">Copy Policy URL</button>
                     <a id="open-standalone-btn" class="btn-ui sm primary" href="TapColored-Privacy-Policy/">Open Full Page &rarr;</a>
                 </div>
@@ -100,10 +107,35 @@
 
             <footer class="reader-footer">
                 <span>&copy; 2026 Helmi Arghya Santosa (Herghys Studio)</span>
-                <span>PrivacyPolicyCollection Directory</span>
+                <span>Privacy Policy Directory</span>
             </footer>
         </main>
     </div>
 
+    <script>
+        (function () {
+            var btn = document.getElementById('theme-toggle');
+            if (!btn) return;
+            function sync() {
+                var isLight = document.documentElement.getAttribute('data-theme') === 'light';
+                btn.innerHTML = isLight
+                    ? '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>'
+                    : '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>';
+                btn.setAttribute('aria-label', isLight ? 'Switch to dark mode' : 'Switch to light mode');
+            }
+            sync();
+            btn.addEventListener('click', function () {
+                var isLight = document.documentElement.getAttribute('data-theme') === 'light';
+                if (isLight) {
+                    document.documentElement.removeAttribute('data-theme');
+                    localStorage.setItem('herghys_theme', 'dark');
+                } else {
+                    document.documentElement.setAttribute('data-theme', 'light');
+                    localStorage.setItem('herghys_theme', 'light');
+                }
+                sync();
+            });
+        })();
+    </script>
 </body>
 </html>
