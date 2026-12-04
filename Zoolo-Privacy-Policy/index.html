@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Privacy Policy — Zoolo | Herghys Studio</title>
     <meta name="description" content="Privacy Policy for Zoolo by Herghys Studio — designed for children and families in compliance with COPPA and Google Play Families Policy." />
-    <link rel="stylesheet" href="../styles/privacy.css?v=5" />
+    <link rel="stylesheet" href="../styles/privacy.css?v=7" />
     <script>
         (function () {
             var t = localStorage.getItem('herghys_theme') || 'dark';
@@ -22,8 +22,11 @@
 
     <header class="site-header">
         <div class="header-inner">
-            <a href="https://herghys.github.io/" class="brand-logo">herghys<span class="dot">.</span></a>
-            <nav class="site-nav">
+            <div class="header-left">
+                <button type="button" id="menu-toggle" class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">&#9776;</button>
+                <a href="https://herghys.github.io/" class="brand-logo">herghys<span class="dot">.</span></a>
+            </div>
+            <nav id="site-nav" class="site-nav">
                 <a href="https://herghys.github.io/">Home</a>
                 <a href="https://herghys.github.io/resume/">Resume</a>
                 <a href="https://herghys.github.io/portfolio/">Portfolios</a>
@@ -75,23 +78,7 @@
             </div>
         </section>
 
-        <div class="doc-layout">
-            <aside class="toc" aria-label="Table of contents">
-                <div class="toc-title">On this page</div>
-                <ul class="toc-list">
-                    <li><a class="toc-link active" href="#overview">Overview</a></li>
-                    <li><a class="toc-link" href="#children-first">Children’s Privacy (COPPA)</a></li>
-                    <li><a class="toc-link" href="#collection">Information We Do Not Collect</a></li>
-                    <li><a class="toc-link" href="#third-party">Third-Party Services</a></li>
-                    <li><a class="toc-link" href="#ads">Advertising &amp; In-App Purchases</a></li>
-                    <li><a class="toc-link" href="#local-data">Local Device Storage</a></li>
-                    <li><a class="toc-link" href="#parental-rights">Parental Rights</a></li>
-                    <li><a class="toc-link" href="#security">Security</a></li>
-                    <li><a class="toc-link" href="#changes">Changes &amp; Contact</a></li>
-                </ul>
-            </aside>
-
-            <article class="doc-article">
+        <article class="doc-article">
                 <section id="overview" class="doc-section">
                     <h2>Overview</h2>
                     <p>

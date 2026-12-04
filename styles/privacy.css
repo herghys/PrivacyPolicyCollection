@@ -70,6 +70,7 @@ a:hover {
     top: 0;
     height: 100vh;
     overflow-y: auto;
+    padding-bottom: 3.5rem;
 }
 
 .dock-brand-bar {
@@ -665,7 +666,13 @@ a:hover {
 }
 
 .reader-footer {
-    padding: 1.25rem 2.5rem;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 30;
+    background: var(--bg);
+    padding: 0.75rem 2.5rem;
     border-top: 1px solid var(--border);
     display: flex;
     justify-content: space-between;
@@ -738,14 +745,141 @@ a:hover {
 }
 
 .header-inner {
-    max-width: 1040px;
-    margin: 0 auto;
-    padding: 0.9rem 1.5rem;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0.9rem 2rem;
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
     flex-wrap: wrap;
+    position: relative;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 7px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    color: var(--text);
+    cursor: pointer;
+    font-size: 1.1rem;
+    line-height: 1;
+    transition: background 0.12s ease, border-color 0.12s ease;
+}
+
+.menu-toggle:hover {
+    background: var(--surface-hover);
+    border-color: var(--border-strong);
+}
+
+.site-nav {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    flex-wrap: wrap;
+    font-size: 0.875rem;
+}
+
+.toc-drawer {
+    display: none;
+    position: absolute;
+    top: calc(100% + 0.5rem);
+    left: 1.5rem;
+    width: 260px;
+    max-width: calc(100vw - 3rem);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 0.875rem;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+    z-index: 60;
+}
+
+.toc-drawer.open {
+    display: block;
+}
+
+.toc-drawer-title {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--text-muted);
+    margin: 0 0 0.5rem 0.5rem;
+}
+
+.toc-drawer-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.toc-drawer-list a {
+    display: block;
+    padding: 0.4rem 0.5rem;
+    border-radius: 6px;
+    font-size: 0.84375rem;
+    color: var(--text-secondary);
+    text-decoration: none;
+}
+
+.toc-drawer-list a:hover {
+    background: var(--surface-hover);
+    color: var(--accent);
+    text-decoration: none;
+}
+
+@media (max-width: 720px) {
+    .site-nav {
+        display: none;
+    }
+
+    .toc-drawer {
+        left: 1rem;
+        right: 1rem;
+        width: auto;
+    }
+}
+
+@media (min-width: 861px) {
+    .site-nav.open {
+        position: fixed;
+        top: 57px;
+        left: 0;
+        bottom: 0;
+        width: 240px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+        padding: 1.25rem;
+        background: var(--surface);
+        border-top: none;
+        border-right: 1px solid var(--border);
+        z-index: 40;
+    }
+
+    .site-nav.open a {
+        width: 100%;
+        padding: 0.5rem 0.65rem;
+        border-radius: 6px;
+    }
+
+    .site-nav.open a:hover {
+        background: var(--surface-hover);
+    }
 }
 
 .brand-logo {
@@ -778,9 +912,32 @@ a:hover {
 }
 
 .doc-shell {
-    max-width: 1040px;
-    margin: 0 auto;
-    padding: 2.25rem 1.5rem 4rem;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 2rem 2rem 4rem;
+}
+
+@media (min-width: 1101px) {
+    .menu-toggle {
+        display: none;
+    }
+
+    .toc-drawer {
+        display: block;
+        position: fixed;
+        top: 4.75rem;
+        left: 2rem;
+        width: 220px;
+        max-height: calc(100vh - 6rem);
+        overflow-y: auto;
+        box-shadow: none;
+    }
+
+    .doc-shell {
+        padding-left: calc(220px + 4rem);
+        padding-right: 2.5rem;
+    }
 }
 
 .doc-header {
@@ -864,8 +1021,62 @@ a:hover {
     color: var(--text-secondary);
 }
 
+.doc-layout {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 2.5rem;
+    align-items: start;
+}
+
+.toc {
+    position: sticky;
+    top: 1.5rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1rem 1.125rem;
+}
+
+.toc-title {
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: var(--text);
+    margin-bottom: 0.65rem;
+}
+
+.toc-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.toc-link {
+    display: block;
+    padding: 0.35rem 0.5rem;
+    border-radius: 6px;
+    font-size: 0.84375rem;
+    color: var(--text-secondary);
+    text-decoration: none;
+    transition: background 0.12s ease, color 0.12s ease;
+}
+
+.toc-link:hover {
+    background: var(--surface-hover);
+    color: var(--text);
+    text-decoration: none;
+}
+
+.toc-link.active {
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-weight: 600;
+}
+
 .doc-article {
-    max-width: 74ch;
+    max-width: none;
     font-size: 0.96875rem;
     line-height: 1.7;
     color: var(--text-secondary);
@@ -902,4 +1113,48 @@ a:hover {
     gap: 1rem;
     font-size: 0.8125rem;
     color: var(--text-muted);
+}
+
+/* Standalone Policy Pages */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: var(--bg);
+    border-bottom: 1px solid var(--border);
+}
+
+.header-inner {
+    width: 100% !important;
+    max-width: none !important;
+    padding: 0.85rem 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.brand-logo {
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--text);
+}
+
+.site-nav {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    flex-wrap: wrap;
+}
+
+.site-nav a {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+}
+
+.site-nav a:hover {
+    color: var(--text);
+    text-decoration: none;
 }
