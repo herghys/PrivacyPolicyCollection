@@ -44,6 +44,14 @@
 
     var FALLBACK_ENTRIES = [
         {
+            slug: 'TapShapes-Privacy-Policy',
+            appName: 'Tap Shapes',
+            effectiveDate: '2026-12-09',
+            effectiveLabel: 'Dec 9, 2026',
+            sdks: ['Google Play Services', 'AdMob', 'Unity'],
+            mdFile: 'PrivacyPolicy.md'
+        },
+        {
             slug: 'Zoolo-Privacy-Policy',
             appName: 'Zoolo',
             effectiveDate: '2026-11-29',
